@@ -1,5 +1,4 @@
-Welcome to the cyber-dojo wiki!  
-The wiki holds the Work-In-Queue, by repository, in no particular order.
+Work-In-Queue, by repository, in no particular order.
 
 # web
 - upgrade to the latest CodeMirror.
