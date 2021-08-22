@@ -16,7 +16,7 @@ Work-In-Queue, by repository, in no particular order.
 - fix refresh so animal avatar icons on the left are always in view
 
 # runner
-- move traffic-light colour calculation from a Ruby lambda inside the container to a Javascript function in web which is a  visible file that can be edited (like cyber-dojo.sh)
+- move traffic-light colour calculation from a Ruby lambda (inside the docker image) to a Javascript function (running in the browser) which is a visible/editable file, like cyber-dojo.sh
 
 # languages-start-points
 - upgrade language-test-framework images that are failing the latest release test
