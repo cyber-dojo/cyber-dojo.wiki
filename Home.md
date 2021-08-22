@@ -5,8 +5,8 @@ Work-In-Queue, by repository, in no particular order.
 - use white traffic-light for the opening files, and always show red/amber/green predict checkboxes when prediction is on.
 
 # saver
-- migrate katas held in v1 format to v2 format
 - migrate katas held in v0 format to v2 format
+- migrate katas held in v1 format to v2 format
 - extend the API to receive micro-events. Eg, file new/rename/delete, change of current file
 
 # differ
