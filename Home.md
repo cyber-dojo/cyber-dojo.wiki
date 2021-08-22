@@ -1,0 +1,25 @@
+Welcome to the cyber-dojo wiki!  
+The wiki holds the Work-In-Queue, by repository, in no particular order.
+
+web
+- upgrade to the latest CodeMirror.
+- use white traffic-light for the opening files, and always show red/amber/green predict checkboxes when prediction is on.
+
+saver
+- migrate katas held in v1 format to v2 format
+- migrate katas held in v0 format to v2 format
+- extend the API to receive micro-events. Eg, file new/rename/delete, change of current file
+
+differ
+- move diff for v2 kata into saver for speed increase (v2 stores in git format)
+
+dashboard
+- fix refresh so animal avatar icons on the left are always in view
+
+runner
+- move traffic-light colour calculation from a Ruby lambda inside the container to a Javascript function in web which is a  visible file that can be edited (like cyber-dojo.sh)
+
+
+
+
+
