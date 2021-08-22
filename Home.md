@@ -22,6 +22,8 @@ Work-In-Queue, by repository, in no particular order.
 - upgrade language-test-framework images that are failing the latest release test
 - add version number of language to display_name in manifest.json files
 
+# commander
+- copy the functionality to create a start-point image into a new utility?
 
 
 
