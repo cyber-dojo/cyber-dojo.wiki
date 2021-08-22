@@ -18,6 +18,9 @@ Work-In-Queue, by repository, in no particular order.
 # runner
 - move traffic-light colour calculation from a Ruby lambda inside the container to a Javascript function in web which is a  visible file that can be edited (like cyber-dojo.sh)
 
+# languages-start-points
+- upgrade language-test-framework images that are failing the latest release test
+- add version number of language to display_name in manifest.json files
 
 
 
