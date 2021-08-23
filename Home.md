@@ -23,14 +23,15 @@ Work-In-Queue, by repository, in no particular order.
 - fix refresh so animal avatar icons on the left are always in view
 
 # runner
-- move traffic-light colour calculation from a Ruby lambda (inside the docker image) to a Javascript function (running in the browser) which is a visible/editable file, like cyber-dojo.sh
+- move traffic-light colour calculation from a Ruby lambda (inside the docker image) to a Javascript function (running in the browser) which is a visible/editable file, like cyber-dojo.sh. Need care with this; the Javascript could be badly formed, can you do an 'eval' in Javascript and catch the exceptions like the Ruby wrapper inside runner does?
 
 # languages-start-points
 - upgrade language-test-framework images that are failing the latest release test
-- add version number of language to display_name in manifest.json files
+- add version number of language compiler/interpreter to display_name in all manifest.json files
 
 # commander
-- copy the functionality to create a start-point image into a new utility?
+- create separate utility to create a start-point image?
+- aim to move to minikube cluster to run a local server and drop commander?
 
 
 
