@@ -1,5 +1,12 @@
 Work-In-Queue, by repository, in no particular order.
 
+# creator
+- rework creation so home page has two buttons; [create a new practice] and [join an existing practice]
+- after choosing LTF and exercise, you are presented with three creation choices...
+- Solo Style: I'm working on my own
+- Mobbing Style: We will all share the same practice
+- Classroom Style: We will each have our own practice
+
 # web
 - upgrade to the latest CodeMirror.
 - use white traffic-light for the opening files, and always show red/amber/green predict checkboxes when prediction is on.
