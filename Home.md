@@ -4,8 +4,8 @@ Work-In-Queue, by repository, in no particular order.
 - rework creation so home page has two buttons; [create a new practice] and [join an existing practice]
 - after choosing LTF and exercise, you are presented with three creation choices...
 - Solo Style: I'm working on my own
-- Mobbing Style: We will all share the same practice
-- Classroom Style: We will each have our own practice
+- Ensemble Style: We'll practice together using the same files
+- Classroom Style: We'll practice separately on our own files
 
 # web
 - upgrade to the latest CodeMirror.
