@@ -11,6 +11,7 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
 # web
 - upgrade to the latest CodeMirror. Large
 - use white traffic-light for the opening files, and always show red/amber/green predict checkboxes when prediction is on. Medium
+- instead of [output] tab have [stdout,stderr,status=1] tab with stdout in blue (if present), stderr in red (if present)
 
 # saver
 - migrate katas held in v0 format to v2 format. Large
