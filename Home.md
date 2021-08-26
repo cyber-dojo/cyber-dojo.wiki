@@ -7,12 +7,11 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
     - Ensemble Style: We'll practice together, all taking turns on the same files
     - Classroom Style: We'll practice separately, each using our own files.
 
-
 # web
 - upgrade to the latest CodeMirror. Large
 - use white traffic-light for the opening files, and always show red/amber/green predict checkboxes when prediction is on. Medium
 - instead of [output] tab have [stdout,stderr,status=1] tab with stdout in blue (if present), stderr in red (if present)
-- provide env-var to disable prediction+auto_revert
+- provide env-var to disable prediction+auto_revert. Small.
 
 # saver
 - migrate katas held in v0 format to v2 format. Large
@@ -25,6 +24,7 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
 
 # dashboard
 - fix refresh so animal avatar icons on the left are always in view. Size=?
+- allow multiple groups on a single dashboard (tabs?). Medium.
 
 # runner
 - move traffic-light colour calculation from a Ruby lambda (inside the docker image) to a Javascript function (running in the browser) which is a visible/editable file, like cyber-dojo.sh. Need care with this; the Javascript could be badly formed, can you do an 'eval' in Javascript and catch the exceptions like the Ruby wrapper inside runner does? Very Large
