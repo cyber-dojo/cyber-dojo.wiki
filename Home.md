@@ -20,7 +20,6 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
 - extend the API to receive micro-events. Eg, file new/rename/delete, change of current file. Large
 
 # differ
-- move Merkely reporter cronjob into a new repo called merkely-reporter. Small
 - move diff for v2 kata into saver for speed increase (v2 stores in git format). Large
 
 # dashboard
