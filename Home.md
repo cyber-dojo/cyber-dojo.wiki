@@ -6,7 +6,7 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
     - Solo Style: I'm working on my own
     - Ensemble Style: We'll practice together, all taking turns on the same files
     - Classroom Style: We'll practice separately, each using our own files.
-    - Made a start on this. See branch `create-type-last`
+    - Started on branch `create-type-last`
 
 # web
 - upgrade to the latest CodeMirror. Large
