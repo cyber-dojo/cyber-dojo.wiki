@@ -14,11 +14,12 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
 - instead of [output] tab have [stdout,stderr,status=1] tab with stdout in blue (if present), stderr in red (if present). Small.
 - allow some files (eg test files) to be marked read-only. Large.
 - provide env-var to disable prediction+auto_revert. Small.
+- extend diff to show micro-events. Eg, file new/rename/delete, change of current file. Medium
 
 # saver
 - migrate katas held in v0 format to v2 format. Large
 - migrate katas held in v1 format to v2 format. Large
-- extend the API to receive micro-events. Eg, file new/rename/delete, change of current file. Large
+- extend the API to receive micro-events. Eg, file new/rename/delete, change of current file. Medium
 
 # differ
 - move diff for v2 kata into saver for speed increase (v2 stores in git format). Large
