@@ -1,12 +1,7 @@
 Work-In-Queue, by repository, in no particular order, with a size indication.
 
 # creator 
-- rework so home page has two buttons; [create a new practice] and [join an existing practice]. Medium 
-  - after choosing LTF and exercise, you are presented with three creation choices...
-    - Solo Style: I'm working on my own
-    - Ensemble Style: We'll practice together, all taking turns on the same files
-    - Classroom Style: We'll practice separately, each using our own files.
-    - Started on branch `create-type-last`
+- fix CI script so it passes through the pipeline. Small
 
 # web
 - upgrade to the latest CodeMirror. Large
