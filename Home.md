@@ -4,16 +4,15 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
 # web
 - upgrade to the latest CodeMirror. Large
 - provide web.env option to not show the [dashboard] button. Small.
+- provide web.env option to not show prediction+auto_revert feature. Small.
 - extend diff to show micro-events. Eg, file new/rename/delete, change of current file. Medium
 - use white traffic-light for the opening files, and always show red/amber/green predict checkboxes when prediction is on. Medium
 - instead of [output] tab have [stdout,stderr,status=1] tab with stdout in blue (if present), stderr in red (if present). Small.
-- provide env-var option to disable prediction+auto_revert. Small.
-- allow some files (eg test files) to be marked read-only. size=?
+- allow some files (eg test files) to be marked read-only? size=?
 
 # saver
-- migrate katas held in v0 format to v2 format. Large
-- migrate katas held in v1 format to v2 format. Large
 - extend the API to receive micro-events. Eg, file new/rename/delete, change of current file. Medium
+- migrate katas held in v0/v1 format to v2 format. Large
 
 # differ
 - move diff for v2 kata into saver for speed increase (v2 stores in git format). Large
