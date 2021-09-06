@@ -1,8 +1,8 @@
 Work-In-Queue, by repository, in no particular order, with a size indication.
-Small means ~ 2 hour
-Medium means ~ 2 days
-Large means ~ 2 weeks
-Very Large means ~ 2 months 
+- Small means ~ 2 hour
+- Medium means ~ 2 days
+- Large means ~ 2 weeks
+- Very Large means ~ 2 months 
 
 
 # web
