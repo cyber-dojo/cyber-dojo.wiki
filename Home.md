@@ -4,6 +4,8 @@ Work-In-Queue, by repository, in no particular order, with a size indication.
 - Large means ~ 2 weeks
 - Very Large means ~ 2 months 
 
+# reporter
+- move reporter repo to cyber-dojo-tools org. Small
 
 # web
 - upgrade to the latest CodeMirror. Large
