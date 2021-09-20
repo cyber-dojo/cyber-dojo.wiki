@@ -1,4 +1,4 @@
-Work-In-Queue, by repository, in no particular order, with a size indication.
+Work-In-Queue, by repository, in no particular order, with a rough size indication.
 - Small means ~ 2 hour
 - Medium means ~ 2 days
 - Large means ~ 2 weeks
